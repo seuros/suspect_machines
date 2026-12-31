@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.1](https://github.com/seuros/suspect_machines/compare/suspect-machines-v0.7.0...suspect-machines-v0.7.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([64a793a](https://github.com/seuros/suspect_machines/commit/64a793a2457afefab2b0b2b17943c3c6d066a6f9))
+
 ## [0.7.0](https://github.com/seuros/suspect_machines/compare/suspect-machines-v0.6.0...suspect-machines-v0.7.0) (2026-11-17)
 
 
